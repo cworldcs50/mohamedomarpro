@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Mohamed Omar Ibrahim Fahmy — Flutter Developer &amp; Mobile App Engineer specializing in Clean Architecture, BLoC, Firebase, and AI-integrated mobile applications." />
+  <meta name="keywords"
+    content="Flutter Developer, Mobile App Developer, Dart, BLoC, Firebase, Clean Architecture, AI, Egypt" />
+  <meta name="author" content="Mohamed Omar Ibrahim Fahmy" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Mohamed Omar Ibrahim Fahmy | Flutter Developer" />
+  <meta property="og:description"
+    content="Senior Flutter Developer crafting scalable, AI-powered mobile applications." />
+  <meta property="og:type" content="website" />
+
+  <title>Mohamed Omar Ibrahim Fahmy | Flutter Developer</title>
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Favicon inline SVG -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='28'>🚀</text></svg>" />
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       MOBILE NAV OVERLAY
+  ═══════════════════════════════════════════ -->
+  <nav class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile navigation">
+    <a href="#hero">HOME</a>
+    <a href="#about">ABOUT</a>
+    <a href="#skills">SKILLS</a>
+    <a href="#projects">PROJECTS</a>
+    <a href="#experience">EXPERIENCE</a>
+    <a href="#services">SERVICES</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════ -->
+  <header id="navbar" role="banner">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Home">MOI<span>.dev</span></a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#skills">SKILLS</a></li>
+        <li><a href="#projects">PROJECTS</a></li>
+        <li><a href="#experience">EXPERIENCE</a></li>
+        <li><a href="#services">SERVICES</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode" title="Toggle theme"></button>
+        <button class="hamburger" id="hamburger" aria-label="Open mobile menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════
+         HERO
+    ═══════════════════════════════════════════ -->
+    <section id="hero" aria-label="Introduction">
+      <div class="hero-bg-orb orb1"></div>
+      <div class="hero-bg-orb orb2"></div>
+
+      <div class="container">
+        <div class="hero-content">
+
+          <div class="hero-badge" role="status">
+            AVAILABLE FOR OPPORTUNITIES
+          </div>
+
+          <h1 class="hero-name">
+            Mohamed Omar
+            <span class="highlight">Ibrahim Fahmy</span>
+          </h1>
+
+          <p class="hero-title">
+            <span id="typingText">Flutter Developer</span><span class="cursor" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero-intro">
+            Engineering precision-crafted mobile experiences that scale — from pixel-perfect UI to AI-powered backends.
+            Specialized in Flutter, Clean Architecture, and intelligent app ecosystems.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" id="hero-view-projects">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22,4 12,14.01 9,11.01" />
+              </svg>
+              View Projects
+            </a>
+            <a href="#contact" class="btn btn-outline" id="hero-contact">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              Contact Me
+            </a>
+          </div>
+        </div>
+
+        <!-- Stats (desktop) -->
+        <div class="hero-stats" aria-label="Quick stats">
+          <div class="stat-item">
+            <div class="stat-number counter" data-target="5">0</div>
+            <div class="stat-label">Apps Shipped</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number counter" data-target="3">0</div>
+            <div class="stat-label">Years Coding</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">3.27</div>
+            <div class="stat-label">GPA / 4.0</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number counter" data-target="10">0</div>
+            <div class="stat-label">Technologies</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         ABOUT
+    ═══════════════════════════════════════════ -->
+    <section id="about" class="section" aria-label="About me">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">01 — ABOUT</span>
+          <h2 class="section-title">The Developer Behind the Code</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="about-grid">
+
+          <!-- Photo -->
+          <div class="about-photo-wrap reveal">
+            <div class="photo-frame">
+              <img src="profile_photo.jpg" alt="Mohamed Omar Ibrahim Fahmy — Flutter Developer" loading="lazy" />
+              <div class="photo-corner tl"></div>
+              <div class="photo-corner tr"></div>
+              <div class="photo-corner bl"></div>
+              <div class="photo-corner br"></div>
+            </div>
+            <div class="about-tags">
+              <span class="tag">Flutter</span>
+              <span class="tag">Dart</span>
+              <span class="tag">Clean Arch</span>
+              <span class="tag">BLoC/Cubit</span>
+              <span class="tag">Firebase</span>
+              <span class="tag">AI/ML</span>
+              <span class="tag">Figma</span>
+            </div>
+          </div>
+
+          <!-- Text -->
+          <div class="about-text">
+            <h3 class="reveal">Who I Am</h3>
+            <p class="reveal reveal-delay-1">
+              I'm a <strong>Flutter Developer</strong> and fourth-year <em>Artificial Intelligence &amp; Data
+                Science</em> student
+              at Beni Sueif National University (GPA 3.27/4.0). Over the past three years,
+              I've been obsessively engineering mobile experiences that don't just function — they <em>feel</em>
+              engineered.
+            </p>
+            <p class="reveal reveal-delay-2">
+              My philosophy is simple: architecture first, beauty always. I live in the intersection between
+              clean, testable codebases and pixel-perfect UI. Whether it's a legal AI assistant, a veterinary
+              diagnosis platform, or a plant disease classifier, I build software that <strong>solves real problems with
+                technical precision</strong>.
+            </p>
+            <p class="reveal reveal-delay-3">
+              I'm deeply invested in the mobile AI frontier — integrating machine learning models, RAG pipelines,
+              and intelligent chatbots directly into Flutter apps. I contribute to open-source projects, train with
+              elite developer communities (GDSC, ITI, DEPI), and compete in collegiate programming contests.
+            </p>
+
+            <div class="about-details reveal reveal-delay-4">
+              <div class="detail-item">
+                <label>Location</label>
+                <span>Egypt 🇪🇬</span>
+              </div>
+              <div class="detail-item">
+                <label>Degree</label>
+                <span>AI &amp; Data Science (Y4)</span>
+              </div>
+              <div class="detail-item">
+                <label>Email</label>
+                <span>mohamedomer2582004@gmail.com</span>
+              </div>
+              <div class="detail-item">
+                <label>Phone</label>
+                <span>+201001454337</span>
+              </div>
+              <div class="detail-item">
+                <label>Languages</label>
+                <span>Arabic (Native) · English (Very Good)</span>
+              </div>
+              <div class="detail-item">
+                <label>Status</label>
+                <span style="color: var(--accent-green);">Open to Work</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SKILLS
+    ═══════════════════════════════════════════ -->
+    <section id="skills" class="section" aria-label="Technical skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">02 — SKILLS</span>
+          <h2 class="section-title">Technical Arsenal</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="skills-grid">
+
+          <div class="skill-category reveal">
+            <div class="skill-category-title">Languages</div>
+            <div class="skill-pills">
+              <span class="skill-pill">Dart</span>
+              <span class="skill-pill">C++</span>
+              <span class="skill-pill">Java</span>
+              <span class="skill-pill">PHP</span>
+              <span class="skill-pill">SQL</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal reveal-delay-1">
+            <div class="skill-category-title">Mobile Development</div>
+            <div class="skill-pills">
+              <span class="skill-pill">Flutter</span>
+              <span class="skill-pill">Android</span>
+              <span class="skill-pill">iOS</span>
+              <span class="skill-pill">Responsive Design</span>
+              <span class="skill-pill">Localization</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal reveal-delay-2">
+            <div class="skill-category-title">Architecture &amp; Patterns</div>
+            <div class="skill-pills">
+              <span class="skill-pill">Clean Architecture</span>
+              <span class="skill-pill">MVVM</span>
+              <span class="skill-pill">MVC</span>
+              <span class="skill-pill">SOLID Principles</span>
+              <span class="skill-pill">DI</span>
+              <span class="skill-pill">OOP</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal reveal-delay-3">
+            <div class="skill-category-title">State Management</div>
+            <div class="skill-pills">
+              <span class="skill-pill">BLoC / Cubit</span>
+              <span class="skill-pill">GetX</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal">
+            <div class="skill-category-title">Cloud &amp; Backend</div>
+            <div class="skill-pills">
+              <span class="skill-pill">Firebase</span>
+              <span class="skill-pill">Supabase</span>
+              <span class="skill-pill">PHP Backend</span>
+              <span class="skill-pill">FCM</span>
+              <span class="skill-pill">NoSQL</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal reveal-delay-1">
+            <div class="skill-category-title">AI &amp; Machine Learning</div>
+            <div class="skill-pills">
+              <span class="skill-pill">ML Integration</span>
+              <span class="skill-pill">Deep Learning</span>
+              <span class="skill-pill">RAG</span>
+              <span class="skill-pill">TensorFlow Lite</span>
+              <span class="skill-pill">AI Chatbots</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal reveal-delay-2">
+            <div class="skill-category-title">Tools &amp; DevOps</div>
+            <div class="skill-pills">
+              <span class="skill-pill">Git</span>
+              <span class="skill-pill">GitHub</span>
+              <span class="skill-pill">CI/CD</span>
+              <span class="skill-pill">Figma</span>
+              <span class="skill-pill">Google Maps SDK</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal reveal-delay-3">
+            <div class="skill-category-title">Core CS</div>
+            <div class="skill-pills">
+              <span class="skill-pill">DSA</span>
+              <span class="skill-pill">Problem Solving</span>
+              <span class="skill-pill">UI/UX Design</span>
+              <span class="skill-pill">Agile</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         PROJECTS
+    ═══════════════════════════════════════════ -->
+    <section id="projects" class="section" aria-label="Projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">03 — PROJECTS</span>
+          <h2 class="section-title">What I've Built</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <article class="project-card reveal" aria-label="Egyptian Legal Assistant project">
+            <div class="project-number" aria-hidden="true">01</div>
+            <div class="project-icon" aria-hidden="true">⚖️</div>
+            <h3 class="project-title">Egyptian Legal Assistant</h3>
+            <p class="project-desc">
+              A comprehensive AI-powered legal assistance app built for Egyptian users.
+              Features an intelligent chatbot, multi-factor auth (Google, Facebook, Email),
+              FCM push notifications, MVVM architecture, BLoC state management,
+              full Arabic localization, and responsive light/dark themes.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">Flutter</span>
+              <span class="tech-tag">BLoC</span>
+              <span class="tech-tag">Firebase</span>
+              <span class="tech-tag">AI Chatbot</span>
+              <span class="tech-tag">MVVM</span>
+              <span class="tech-tag">Figma</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/cworldcs50/egyptian_legal_assistant_full_project" target="_blank"
+                rel="noopener noreferrer" class="project-link" aria-label="GitHub repository">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+                GitHub
+              </a>
+              <a href="https://www.linkedin.com/posts/mohamedomaribrahim_flutter-ai-rag-ugcPost-7461378774203252736-465c/"
+                target="_blank" rel="noopener noreferrer" class="project-link" aria-label="Demo video on LinkedIn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="5,3 19,12 5,21" />
+                </svg>
+                Demo
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal reveal-delay-1" aria-label="E-commerce Ecosystem project">
+            <div class="project-number" aria-hidden="true">02</div>
+            <div class="project-icon" aria-hidden="true">🛒</div>
+            <h3 class="project-title">E-Commerce Ecosystem</h3>
+            <p class="project-desc">
+              A full-scale, three-app commerce platform: User App, Admin App, and Delivery App.
+              Built with a PHP backend, GetX state management, Google Maps integration
+              for real-time order tracking and location selection, Firebase Messaging,
+              and ongoing payment gateway integration.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">Flutter</span>
+              <span class="tech-tag">PHP Backend</span>
+              <span class="tech-tag">GetX</span>
+              <span class="tech-tag">Google Maps</span>
+              <span class="tech-tag">Firebase</span>
+              <span class="tech-tag">MVC</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/cworldcs50/full_ecommerce_project" target="_blank" rel="noopener noreferrer"
+                class="project-link" aria-label="GitHub repository">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal reveal-delay-2" aria-label="Vet Vision project">
+            <div class="project-number" aria-hidden="true">03</div>
+            <div class="project-icon" aria-hidden="true">🐾</div>
+            <h3 class="project-title">Vet Vision</h3>
+            <p class="project-desc">
+              Graduation project — a comprehensive AI veterinary mobile ecosystem with
+              separate Doctor and Patient modules. Enables doctor appointment scheduling,
+              patient booking, and ongoing AI model integration for automated
+              animal disease diagnosis. Full UI designed in Figma.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">Flutter</span>
+              <span class="tech-tag">Dart</span>
+              <span class="tech-tag">AI Integration</span>
+              <span class="tech-tag">Chatbot</span>
+              <span class="tech-tag">Figma</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/cworldcs50/vet_vision" target="_blank" rel="noopener noreferrer"
+                class="project-link" aria-label="GitHub repository">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal" aria-label="Flora Vision project">
+            <div class="project-number" aria-hidden="true">04</div>
+            <div class="project-icon" aria-hidden="true">🌿</div>
+            <h3 class="project-title">Flora Vision</h3>
+            <p class="project-desc">
+              A plant disease classification app powered by deep learning — classifies
+              38 distinct plant diseases with real-time image capture and gallery upload.
+              A production-ready TensorFlow Lite model integrated directly into a
+              beautifully responsive Flutter UI.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">Flutter</span>
+              <span class="tech-tag">TensorFlow Lite</span>
+              <span class="tech-tag">Deep Learning</span>
+              <span class="tech-tag">ML Integration</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/cworldcs50/flora_vision" target="_blank" rel="noopener noreferrer"
+                class="project-link" aria-label="GitHub repository">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+                GitHub
+              </a>
+              <a href="https://www.linkedin.com/posts/mohamedomaribrahim_flutter-machinelearning-tensorflowlite-ugcPost-7415008491116953600-GSRQ/"
+                target="_blank" rel="noopener noreferrer" class="project-link" aria-label="Demo video on LinkedIn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="5,3 19,12 5,21" />
+                </svg>
+                Demo
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card reveal reveal-delay-1" aria-label="Mushaf Imad Flutter project">
+            <div class="project-number" aria-hidden="true">05</div>
+            <div class="project-icon" aria-hidden="true">📖</div>
+            <h3 class="project-title">Mushaf Imad Flutter</h3>
+            <p class="project-desc">
+              Open-source contribution to Itqan Community's comprehensive Flutter package
+              for the Holy Quran. Implemented Mekkan/Medinan chapter filtering, resolved
+              critical issues, and worked within a professional CI/CD pipeline — real-world,
+              collaborative open-source engineering at scale.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">Flutter</span>
+              <span class="tech-tag">Dart</span>
+              <span class="tech-tag">CI/CD</span>
+              <span class="tech-tag">Open Source</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Itqan-community/mushaf-imad-flutter/pull/82" target="_blank"
+                rel="noopener noreferrer" class="project-link" aria-label="GitHub pull request">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+                PR #82
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         EXPERIENCE
+    ═══════════════════════════════════════════ -->
+    <section id="experience" class="section" aria-label="Experience and training">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">04 — EXPERIENCE</span>
+          <h2 class="section-title">Training &amp; Education</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="timeline">
+
+          <div class="timeline-item reveal">
+            <div class="timeline-date">2024 — Present</div>
+            <div class="timeline-role">Digital Egypt Pioneers Initiative (DEPI)</div>
+            <div class="timeline-company">Mobile App Development Track — Egypt Government Initiative</div>
+            <ul class="timeline-points">
+              <li>Intensive training in professional Flutter application development with industry-standard practices.
+              </li>
+              <li>Completed hands-on projects covering state management, API integration, and Firebase services.</li>
+              <li>Collaborated in agile team environments simulating real-world product development cycles.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item reveal reveal-delay-1">
+            <div class="timeline-date">2024</div>
+            <div class="timeline-role">Flutter Developer — ITI Training</div>
+            <div class="timeline-company">Information Technology Institute (ITI), Egypt</div>
+            <ul class="timeline-points">
+              <li>Completed professional Flutter track covering advanced UI, clean architecture, and deployment.</li>
+              <li>Built production-ready applications integrating Firebase, REST APIs, and complex state management.
+              </li>
+              <li>Received mentorship from senior engineers on code quality, testing, and CI/CD pipelines.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item reveal reveal-delay-2">
+            <div class="timeline-date">2023 — Present</div>
+            <div class="timeline-role">Open Source Contributor</div>
+            <div class="timeline-company">Itqan Community — Mushaf Imad Flutter</div>
+            <ul class="timeline-points">
+              <li>Contributed critical features to a widely-used Flutter Quran package with CI/CD workflow.</li>
+              <li>Implemented chapter filtering (Mekkan/Medinan), improving content discovery for thousands of users.
+              </li>
+              <li>Resolved bugs and maintained code quality standards in a collaborative GitHub environment.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item reveal reveal-delay-3">
+            <div class="timeline-date">2021 — Present</div>
+            <div class="timeline-role">AI &amp; Data Science Student</div>
+            <div class="timeline-company">Faculty of Computers &amp; AI — Beni Sueif National University</div>
+            <ul class="timeline-points">
+              <li>Maintaining a strong GPA of 3.27/4.0 in the Artificial Intelligence &amp; Data Science program.</li>
+              <li>Applied academic ML knowledge to real Flutter applications including plant disease classification.
+              </li>
+              <li>Placed 3rd in college at the ACPC (Arab Collegiate Programming Contest) for problem solving.</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SERVICES
+    ═══════════════════════════════════════════ -->
+    <section id="services" class="section" aria-label="Services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">05 — SERVICES</span>
+          <h2 class="section-title">What I Offer</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="services-grid">
+
+          <div class="service-card reveal">
+            <span class="service-icon" aria-hidden="true">📱</span>
+            <h3 class="service-title">Flutter App Development</h3>
+            <p class="service-desc">
+              End-to-end cross-platform mobile apps for Android and iOS.
+              From wireframe to production — built with Clean Architecture,
+              BLoC/GetX state management, and pixel-perfect UI from your Figma designs.
+            </p>
+          </div>
+
+          <div class="service-card reveal reveal-delay-1">
+            <span class="service-icon" aria-hidden="true">🤖</span>
+            <h3 class="service-title">AI Integration in Mobile Apps</h3>
+            <p class="service-desc">
+              Embed AI superpowers into your mobile product — chatbots, RAG pipelines,
+              on-device ML models (TensorFlow Lite), image classification, and
+              intelligent automation using the latest AI APIs and frameworks.
+            </p>
+          </div>
+
+          <div class="service-card reveal reveal-delay-2">
+            <span class="service-icon" aria-hidden="true">🔥</span>
+            <h3 class="service-title">Firebase &amp; Backend Integration</h3>
+            <p class="service-desc">
+              Full Firebase ecosystem setup: Authentication (multi-factor), Firestore,
+              Realtime Database, FCM push notifications, and Supabase as an
+              alternative. PHP API backend development for custom server-side logic.
+            </p>
+          </div>
+
+          <div class="service-card reveal reveal-delay-3">
+            <span class="service-icon" aria-hidden="true">🎨</span>
+            <h3 class="service-title">UI/UX Design &amp; Consulting</h3>
+            <p class="service-desc">
+              Strategic design consulting: user flow architecture, Figma prototyping,
+              accessibility-first responsive design, Arabic/RTL localization,
+              and theme system design for scalable, brand-consistent interfaces.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         CAREER OBJECTIVE
+    ═══════════════════════════════════════════ -->
+    <section id="objective" class="section" aria-label="Career objective">
+      <div class="container">
+        <div class="section-header reveal" style="justify-content: center; text-align: center;">
+          <span class="section-label">06 — DIRECTION</span>
+        </div>
+
+        <div class="objective-inner">
+          <blockquote class="objective-quote reveal">
+            I am building toward a future where mobile applications aren't just tools — they're
+            <span class="objective-accent">intelligent partners</span>.
+            My goal is to join a forward-thinking team where I can architect scalable Flutter ecosystems,
+            push the boundaries of <span class="objective-accent">on-device AI</span>,
+            and contribute to products that genuinely improve how people work and live.
+            I bring clean code, relentless curiosity, and the conviction that
+            <span class="objective-accent">great software starts with great engineering culture</span>.
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         ACTIVITIES
+    ═══════════════════════════════════════════ -->
+    <section id="activities" class="section" aria-label="Activities and leadership">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">07 — COMMUNITY</span>
+          <h2 class="section-title">Leadership &amp; Activities</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="activities-grid">
+          <div class="activity-item reveal">
+            <div class="activity-dot"></div>
+            <div class="activity-text">Vice President of AI File — Etihad Beshbabha</div>
+          </div>
+          <div class="activity-item reveal reveal-delay-1">
+            <div class="activity-dot"></div>
+            <div class="activity-text">Organizer — GDSC (Google Developer Student Club)</div>
+          </div>
+          <div class="activity-item reveal reveal-delay-2">
+            <div class="activity-dot"></div>
+            <div class="activity-text">Organizer — Matrix Summit at GUC</div>
+          </div>
+          <div class="activity-item reveal reveal-delay-3">
+            <div class="activity-dot"></div>
+            <div class="activity-text">ACPC (Arab Collegiate Programming Contest) — 3rd Place in College</div>
+          </div>
+          <div class="activity-item reveal">
+            <div class="activity-dot"></div>
+            <div class="activity-text">Digital Egypt Pioneers Initiative (DEPI) — Mobile App Track</div>
+          </div>
+          <div class="activity-item reveal reveal-delay-1">
+            <div class="activity-dot"></div>
+            <div class="activity-text">AI Career Essentials (AiCE) — Certificate</div>
+          </div>
+          <div class="activity-item reveal reveal-delay-2">
+            <div class="activity-dot"></div>
+            <div class="activity-text">Complete Flutter &amp; Dart — Udemy Certification</div>
+          </div>
+          <div class="activity-item reveal reveal-delay-3">
+            <div class="activity-dot"></div>
+            <div class="activity-text">Clean Architecture with Flutter — Advanced Course</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         CONTACT
+    ═══════════════════════════════════════════ -->
+    <section id="contact" class="section" aria-label="Contact me">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">08 — CONTACT</span>
+          <h2 class="section-title">Let's Build Something</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="contact-grid">
+
+          <!-- Info -->
+          <div>
+            <div class="contact-info reveal">
+              <h3>Ready to collaborate?</h3>
+              <p>
+                Whether you have a project in mind, need a Flutter expert on your team,
+                or just want to talk mobile AI — my inbox is always open.
+                Let's engineer something exceptional together.
+              </p>
+            </div>
+
+            <div class="contact-links reveal reveal-delay-1">
+              <a href="mailto:mohamedomer2582004@gmail.com" class="contact-link-item" aria-label="Send email">
+                <div class="contact-link-icon" aria-hidden="true">✉️</div>
+                mohamedomer2582004@gmail.com
+              </a>
+              <a href="tel:+201001454337" class="contact-link-item" aria-label="Call phone number">
+                <div class="contact-link-icon" aria-hidden="true">📞</div>
+                +201001454337
+              </a>
+              <span class="contact-link-item">
+                <div class="contact-link-icon" aria-hidden="true">📍</div>
+                Egypt — Open to Remote &amp; On-site
+              </span>
+            </div>
+
+            <div class="social-links reveal reveal-delay-2" aria-label="Social media links">
+              <a href="https://github.com/cworldcs50" target="_blank" rel="noopener noreferrer" class="social-btn"
+                aria-label="GitHub profile" title="GitHub">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/mohamedomaribrahim/" target="_blank" rel="noopener noreferrer"
+                class="social-btn" aria-label="LinkedIn profile" title="LinkedIn">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect x="2" y="9" width="4" height="12" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </a>
+              <a href="https://www.youtube.com/@cworldcs50" target="_blank" rel="noopener noreferrer" class="social-btn"
+                aria-label="YouTube channel" title="YouTube">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.57 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.47a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z" />
+                  <polygon points="9.75,15.02 15.5,12 9.75,8.98" />
+                </svg>
+              </a>
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="social-btn"
+                aria-label="Facebook profile" title="Facebook">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Form -->
+          <div class="reveal reveal-delay-2">
+            <form id="contactForm" class="contact-form" novalidate aria-label="Contact form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Name</label>
+                  <input type="text" id="contact-name" name="name" placeholder="Your Name" required
+                    autocomplete="name" />
+                </div>
+                <div class="form-group">
+                  <label for="contact-email">Email</label>
+                  <input type="email" id="contact-email" name="email" placeholder="your@email.com" required
+                    autocomplete="email" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="contact-subject">Subject</label>
+                <input type="text" id="contact-subject" name="subject" placeholder="What's this about?" />
+              </div>
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" rows="6"
+                  placeholder="Tell me about your project or opportunity..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary form-submit" id="contact-submit">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="22" y1="2" x2="11" y2="13" />
+                  <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                </svg>
+                SEND MESSAGE
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer role="contentinfo">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        © 2025 <span style="color: var(--accent-cyan);">Mohamed Omar Ibrahim Fahmy</span>.
+        Engineered with Flutter expertise &amp; creative precision.
+      </p>
+      <a href="#hero" class="footer-back" aria-label="Back to top">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="18,15 12,9 6,15" />
+        </svg>
+        Back to Top
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
